@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <app version="1">
   <name>Sonic Mania</name>
-  <coder>Clownacy, Rubberduckycooly, chuliRMG</coder>
-  <version>1.0.7</version>
-  <release_date>20230905000000</release_date>
-  <url>https://github.com/Clownacy/Sonic-Mania-Decompilation</url>
+  <coder>Clownacy, Rubberduckycooly, chuliRMG, vbarros22</coder>
+  <version>Beta 3</version>
+  <release_date>20261107000000</release_date>
+  <url>https://github.com/vbarros22/Sonic-Mania-Decompilation-Wii-U</url>
   <short_description>By the Mania for the Mania</short_description>
   <long_description>Notes:
 * Put your 'Data.rsdk' file in the 'v5' folder in the 'RSDK' folder on the SD card. The full path should be '[sd card]/RSDK/v5/Data.rsdk'.
 * If you own the Sonic Mania Plus DLC, then you can enable it by editing the 'RSDK/v5/Settings.ini' file to have the 'dlcEnabled' variable set to 'y'.
-* To change the username that pops up in the main menu, set the 'username' variable in 'RSDK/v5/Settings.ini' to the name you'd like.</long_description>
+* The username shown in the main menu comes from your Mii. To use a different name, set the 'username' variable in 'RSDK/v5/Settings.ini'.
+* Screen filters (Options > Video): Sharp, Smooth and two CRT styles with scanlines.</long_description>
   <category>game</category>
 </app>

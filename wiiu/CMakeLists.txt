@@ -26,7 +26,7 @@ if(WIIU)
 	wut_create_wuhb(SonicMania
 		NAME      "Sonic Mania"
 		SHORTNAME "Sonic Mania"
-		AURTHOR   "Clownacy, Rubberduckycooly, chuliRMG"
+		AUTHOR    "Clownacy, Rubberduckycooly, chuliRMG, vbarros22"
 		ICON      "../wiiu/icon.png"
 		TVSPLASH  "../wiiu/tv.png"
 		DRCSPLASH "../wiiu/drc.png"
