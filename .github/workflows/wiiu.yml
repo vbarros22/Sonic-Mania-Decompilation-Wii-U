@@ -82,8 +82,21 @@ jobs:
           name: sonic-mania-wiiu
           path: artifacts
 
-      - name: Draft release for tags
+      # Leave releases that were already published by hand alone: the action would
+      # otherwise switch them back to drafts.
+      - name: Check for an existing release
+        id: existing
         if: startsWith(github.ref, 'refs/tags/wiiu-')
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          code=$(curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $GH_TOKEN" \
+            "https://api.github.com/repos/$GITHUB_REPOSITORY/releases/tags/$GITHUB_REF_NAME")
+          echo "published=$([ "$code" = 200 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+
+      - name: Draft release for tags
+        if: startsWith(github.ref, 'refs/tags/wiiu-') && steps.existing.outputs.published != 'true'
         uses: softprops/action-gh-release@v2
         with:
           draft: true
