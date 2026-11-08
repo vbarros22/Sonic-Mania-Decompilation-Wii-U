@@ -31,7 +31,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          dkp-pacman -Sy --noconfirm --needed ppc-libogg
+          dkp-pacman -Sy --noconfirm --needed ppc-libogg ppc-libvorbis ppc-libpng ppc-pkg-config
           source /opt/devkitpro/ppcvars.sh
 
           cd "$RUNNER_TEMP"
