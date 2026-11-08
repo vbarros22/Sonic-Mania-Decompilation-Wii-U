@@ -27,8 +27,7 @@ Requires [devkitPro](https://devkitpro.org/wiki/Getting_Started) with `wiiu-dev`
 git clone --recursive -b sonic-mania-wiiu-updated https://github.com/vbarros22/Sonic-Mania-Decompilation-Wii-U.git
 cd Sonic-Mania-Decompilation-Wii-U
 docker run --rm -v "$PWD:/src" -w /src devkitpro/devkitppc bash -c \
-  "dkp-pacman -Sy --noconfirm ppc-libogg ppc-libvorbis ppc-libpng ppc-pkg-config && \
-   cmake -B build wiiu -DCMAKE_BUILD_TYPE=Release --toolchain=\$DEVKITPRO/cmake/WiiU.cmake && cmake --build build"
+  "cmake -B build wiiu -DCMAKE_BUILD_TYPE=Release --toolchain=\$DEVKITPRO/cmake/WiiU.cmake && cmake --build build"
 ```
 If libtheora for Wii U is missing from your devkitPro install, see [the Wii U dependency notes](./dependencies/RSDKv5/dependencies/wiiu/README.md) or the exact steps in [`.github/workflows/wiiu.yml`](./.github/workflows/wiiu.yml).
 

@@ -25,14 +25,24 @@ jobs:
         with:
           submodules: recursive
 
-      # Same recipe as dependencies/RSDKv5/dependencies/wiiu/PKGBUILD, without makepkg
-      # (which refuses to run as root inside the container).
-      - name: Build libtheora for Wii U
+      # The devkitppc image already ships ppc-libogg/libvorbis/libpng/pkg-config (and usually
+      # libtheora). Don't run dkp-pacman here: pkg.devkitpro.org refuses CI runners (HTTP 403).
+      # If libtheora is missing, build it with the same recipe as
+      # dependencies/RSDKv5/dependencies/wiiu/PKGBUILD (makepkg refuses to run as root).
+      - name: Check Wii U libraries / build libtheora if missing
         shell: bash
         run: |
           set -euo pipefail
-          dkp-pacman -Sy --noconfirm --needed ppc-libogg ppc-libvorbis ppc-libpng ppc-pkg-config
           source /opt/devkitpro/ppcvars.sh
+
+          for lib in libogg.a libvorbis.a libvorbisfile.a; do
+            test -f "$PORTLIBS_PREFIX/lib/$lib" || { echo "::error::$lib missing from the devkitppc image"; exit 1; }
+          done
+
+          if [ -f "$PORTLIBS_PREFIX/lib/libtheora.a" ] || [ -f "$PORTLIBS_PREFIX/lib/libtheoradec.a" ]; then
+            echo "libtheora already installed in the image"
+            exit 0
+          fi
 
           cd "$RUNNER_TEMP"
           curl -fsSL -o theora.tar.gz "https://ftp.osuosl.org/pub/xiph/releases/theora/libtheora-${THEORA_VERSION}.tar.gz"
