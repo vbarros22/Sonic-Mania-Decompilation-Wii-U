@@ -1,3 +1,39 @@
+# Sonic Mania for Wii U — v1.0
+
+A Wii U port of the [Sonic Mania decompilation](https://github.com/RSDKModding/Sonic-Mania-Decompilation), based on [Clownacy's Wii U port](https://github.com/Clownacy/Sonic-Mania-Decompilation) and updated to the latest upstream game code and RSDKv5 (v1.1.1).
+
+**Download:** [Releases](https://github.com/vbarros22/Sonic-Mania-Decompilation-Wii-U/releases)
+
+### What's new compared to Clownacy's port
+* Game code and engine updated with about three years of upstream fixes, including faster saving and loading.
+* Screen filters work on Wii U: Sharp, Smooth and two CRT styles with scanlines (GPU approximations of the original shaders).
+* Reworked Wii U audio driver (AX): fixes broken looping, pops and a possible hang.
+* Username taken from your Mii, with accented characters; `username` in `Settings.ini` still overrides it.
+* Builds with current devkitPro/wut (fixes the Nunchuk build error).
+* Automatic `.wuhb` builds on GitHub Actions.
+
+### Installing
+1. Copy `SonicMania.wuhb` to `sd:/wiiu/apps/SonicMania/`.
+2. Copy `Data.rsdk` from your own copy of Sonic Mania (PC/Steam) to `sd:/RSDK/v5/Data.rsdk`.
+3. Optional: copy `sd_card_data/RSDK/v5/Settings.ini` to `sd:/RSDK/v5/`. Set `dlcEnabled=y` if you own Sonic Mania Plus.
+
+### Known limitations
+* Screen filters are approximations: no screen curvature, phosphor mask or bloom.
+* Code mods (mods with a `LogicFile`) cannot be loaded on Wii U. Data-only mods go in `sd:/RSDK/v5/mods/`.
+
+### Building
+Requires [devkitPro](https://devkitpro.org/wiki/Getting_Started) with `wiiu-dev`, or Docker:
+```sh
+git clone --recursive -b sonic-mania-wiiu-updated https://github.com/vbarros22/Sonic-Mania-Decompilation-Wii-U.git
+cd Sonic-Mania-Decompilation-Wii-U
+docker run --rm -v "$PWD:/src" -w /src devkitpro/devkitppc bash -c \
+  "dkp-pacman -Sy --noconfirm ppc-libogg ppc-libvorbis ppc-libpng ppc-pkg-config && \
+   cmake -B build wiiu -DCMAKE_BUILD_TYPE=Release --toolchain=\$DEVKITPRO/cmake/WiiU.cmake && cmake --build build"
+```
+If libtheora for Wii U is missing from your devkitPro install, see [the Wii U dependency notes](./dependencies/RSDKv5/dependencies/wiiu/README.md) or the exact steps in [`.github/workflows/wiiu.yml`](./.github/workflows/wiiu.yml).
+
+---
+
 # **SUPPORT THE OFFICIAL RELEASE OF SONIC MANIA (PLUS)**
 + Without assets from the official releases, this decompilation will not run.
 
