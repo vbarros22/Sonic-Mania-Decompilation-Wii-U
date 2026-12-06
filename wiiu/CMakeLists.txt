@@ -5,6 +5,8 @@ project(SonicMania LANGUAGES C CXX)
 add_executable(SonicMania WIN32
 	"../SonicMania/Game.c"
 	"../SonicMania/Objects/All.c"
+	# The GamePad screen's view of the run in progress: reads the game's state, so it is built as game code
+	"../dependencies/RSDKv5/RSDKv5/RSDK/Dev/WiiU/GameInfo.c"
 )
 
 target_include_directories(SonicMania PRIVATE

@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - sonic-mania-wiiu-updated
+      - "feat/**"
     tags:
       - "wiiu-*"
   pull_request:

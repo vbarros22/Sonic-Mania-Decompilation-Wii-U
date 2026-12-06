@@ -11,6 +11,7 @@ A Wii U port of the [Sonic Mania decompilation](https://github.com/RSDKModding/S
 * Username taken from your Mii, with accented characters; `username` in `Settings.ini` still overrides it.
 * Builds with current devkitPro/wut (fixes the Nunchuk build error).
 * Automatic `.wuhb` builds on GitHub Actions.
+* **The GamePad's own screen** while you play on the TV, from [tinaut1986's Sonic Mania 3DS port](https://github.com/tinaut1986/RSDKv5-Decompilation): time, rings, score and lives in the game's HUD art, the save's emeralds, the item boxes you open, achievements with unlock notices, a stage select and options (themes, TV HUD, camera). **OPTIONS > GAMEPAD > MIRROR** shows the game on the GamePad again (off-TV play); hold a finger on the touch screen for a second to get the GamePad screen back. Details: [`RSDKv5/RSDK/Dev/WiiU`](https://github.com/vbarros22/RSDKv5-Decompilation-Wii-U/tree/feat/gamepad-screen/RSDKv5/RSDK/Dev/WiiU).
 
 ### Installing
 1. Copy `SonicMania.wuhb` to `sd:/wiiu/apps/SonicMania/`.
