@@ -1,4 +1,4 @@
-# Sonic Mania for Wii U — v1.0
+# Sonic Mania for Wii U — v1.1
 
 A Wii U port of the [Sonic Mania decompilation](https://github.com/RSDKModding/Sonic-Mania-Decompilation), based on [Clownacy's Wii U port](https://github.com/Clownacy/Sonic-Mania-Decompilation) and updated to the latest upstream game code and RSDKv5 (v1.1.1).
 
