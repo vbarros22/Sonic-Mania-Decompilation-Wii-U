@@ -6,6 +6,7 @@ on:
       - sonic-mania-wiiu-updated
       - "feat/**"
       - "chore/**"
+      - "fix/**"
     tags:
       - "wiiu-*"
   pull_request:
