@@ -90,7 +90,7 @@ Every push is built by GitHub Actions. A tag named `wiiu-*` creates a draft rele
 
 ## How this port is made
 
-This port is developed with AI: the code changes, fixes and documentation are written with [Claude](https://claude.ai) (Anthropic), working on the decompilation's code. They are directed, reviewed and tested by [vbarros22](https://github.com/vbarros22) on a real Wii U before each release, and the screenshots above come from that hardware.
+This port is developed with AI: the code changes, fixes and documentation are written with [Claude](https://claude.ai) (Anthropic), working on the decompilation's code. They are directed and tested by [vbarros22](https://github.com/vbarros22) on a real Wii U before each release, and the screenshots above come from that hardware.
 
 Found something wrong? [Open an issue](https://github.com/vbarros22/Sonic-Mania-Decompilation-Wii-U/issues/new/choose), with photos of the TV and the GamePad if it shows on screen.
 
