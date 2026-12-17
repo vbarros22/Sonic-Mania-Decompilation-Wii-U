@@ -5,6 +5,7 @@ on:
     branches:
       - sonic-mania-wiiu-updated
       - "feat/**"
+      - "chore/**"
     tags:
       - "wiiu-*"
   pull_request:

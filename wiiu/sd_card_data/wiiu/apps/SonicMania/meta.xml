@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <app version="1">
   <name>Sonic Mania</name>
-  <coder>Clownacy, Rubberduckycooly, chuliRMG, vbarros22</coder>
+  <coder>Clownacy, Rubberduckycooly, chuliRMG, tinaut1986, vbarros22</coder>
   <version>1.1</version>
   <release_date>20261107000000</release_date>
   <url>https://github.com/vbarros22/Sonic-Mania-Decompilation-Wii-U</url>
@@ -10,6 +10,7 @@
 * Put your 'Data.rsdk' file in the 'v5' folder in the 'RSDK' folder on the SD card. The full path should be '[sd card]/RSDK/v5/Data.rsdk'.
 * If you own the Sonic Mania Plus DLC, then you can enable it by editing the 'RSDK/v5/Settings.ini' file to have the 'dlcEnabled' variable set to 'y'.
 * The username shown in the main menu comes from your Mii. To use a different name, set the 'username' variable in 'RSDK/v5/Settings.ini'.
-* Screen filters (Options > Video): Sharp, Smooth and two CRT styles with scanlines.</long_description>
+* Screen filters (Options > Video): Sharp, Smooth and two CRT styles with scanlines.
+* The GamePad shows its own screen: HUD, emeralds, items, achievements, options and a stage select. Options > GamePad > Mirror shows the game on it instead; hold a finger on the touch screen for a second to go back.</long_description>
   <category>game</category>
 </app>
