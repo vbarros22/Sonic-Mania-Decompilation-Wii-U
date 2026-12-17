@@ -8,9 +8,9 @@ Built on the [Sonic Mania decompilation](https://github.com/RSDKModding/Sonic-Ma
 
 | TV | GamePad |
 |---|---|
-| ![Green Hill Zone on the TV](docs/screenshots/tv-green-hill.png) | ![The GamePad screen's Game tab at the same moment](docs/screenshots/gamepad-game.png) |
+| ![Green Hill Zone on the TV, without the HUD](docs/screenshots/tv-green-hill.jpg) | ![The GamePad screen's Game tab at the same moment](docs/screenshots/gamepad-game.png) |
 
-<sub>Captured on a real Wii U.</sub>
+<sub>With TV HUD on Auto, the HUD moves from the TV to the GamePad. Captured on a real Wii U, like every screenshot here.</sub>
 
 ## Features
 
@@ -37,10 +37,17 @@ The text follows the game's language: English, French, Italian, German, Spanish 
 
 **Off-TV play:** set **Options > GamePad** to **Mirror** and the GamePad shows the game, as on the TV. To get the GamePad screen back, hold a finger still on the touch screen for one second.
 
-<!-- More GamePad screenshots go here, in docs/screenshots/:
-| ![Achievements](docs/screenshots/gamepad-achievements.png) | ![Options](docs/screenshots/gamepad-options.png) |
-| ![Stage select](docs/screenshots/gamepad-stages.png) | ![Encore Mode](docs/screenshots/gamepad-encore.png) |
--->
+| Achievements | Options (Sonic theme) |
+|---|---|
+| ![Achievements tab](docs/screenshots/gamepad-achievements.png) | ![Options tab](docs/screenshots/gamepad-options.png) |
+| **Stage select** | **Encore Mode** |
+| ![Extras > Stages](docs/screenshots/gamepad-stages.png) | ![Game tab in Encore Mode](docs/screenshots/gamepad-encore.png) |
+
+### On the TV
+
+| Main menu (CRT filter, Mii name) | Encore Mode (Sonic Mania Plus) |
+|---|---|
+| ![Main menu with a CRT filter and the Mii's name](docs/screenshots/tv-main-menu.jpg) | ![Act clear in Encore Mode](docs/screenshots/tv-encore.jpg) |
 
 ## Installing
 
