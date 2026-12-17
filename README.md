@@ -6,6 +6,12 @@ Built on the [Sonic Mania decompilation](https://github.com/RSDKModding/Sonic-Ma
 
 **[Download the latest release](https://github.com/vbarros22/Sonic-Mania-Decompilation-Wii-U/releases/latest)**
 
+| TV | GamePad |
+|---|---|
+| ![Green Hill Zone on the TV](docs/screenshots/tv-green-hill.png) | ![The GamePad screen's Game tab at the same moment](docs/screenshots/gamepad-game.png) |
+
+<sub>Captured on a real Wii U.</sub>
+
 ## Features
 
 * **The GamePad screen.** While you play on the TV, the GamePad shows its own screen ([see below](#the-gamepad-screen)). You can also mirror the game to the GamePad for off-TV play.
@@ -30,6 +36,11 @@ Touch the tabs at the top to switch between them.
 The text follows the game's language: English, French, Italian, German, Spanish or Japanese.
 
 **Off-TV play:** set **Options > GamePad** to **Mirror** and the GamePad shows the game, as on the TV. To get the GamePad screen back, hold a finger still on the touch screen for one second.
+
+<!-- More GamePad screenshots go here, in docs/screenshots/:
+| ![Achievements](docs/screenshots/gamepad-achievements.png) | ![Options](docs/screenshots/gamepad-options.png) |
+| ![Stage select](docs/screenshots/gamepad-stages.png) | ![Encore Mode](docs/screenshots/gamepad-encore.png) |
+-->
 
 ## Installing
 
@@ -76,6 +87,12 @@ Every push is built by GitHub Actions. A tag named `wiiu-*` creates a draft rele
 | [Sonic-Mania-Decompilation-Wii-U](https://github.com/vbarros22/Sonic-Mania-Decompilation-Wii-U) (this one) | The game code and the Wii U app (icons, metadata, CI) |
 | [RSDKv5-Decompilation-Wii-U](https://github.com/vbarros22/RSDKv5-Decompilation-Wii-U) | The engine, with the Wii U parts and the GamePad screen (`RSDKv5/RSDK/Dev/WiiU`) |
 | [SDL](https://github.com/vbarros22/SDL) (branch `wiiu-wut-compat`) | SDL2 for the Wii U, with the fixes the GamePad screen needs |
+
+## How this port is made
+
+This port is developed with AI: the code changes, fixes and documentation are written with [Claude](https://claude.ai) (Anthropic), working on the decompilation's code. They are directed, reviewed and tested by [vbarros22](https://github.com/vbarros22) on a real Wii U before each release, and the screenshots above come from that hardware.
+
+Found something wrong? [Open an issue](https://github.com/vbarros22/Sonic-Mania-Decompilation-Wii-U/issues/new/choose), with photos of the TV and the GamePad if it shows on screen.
 
 ## Credits
 
