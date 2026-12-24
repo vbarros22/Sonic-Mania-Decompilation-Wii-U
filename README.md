@@ -14,7 +14,7 @@ Built on the [Sonic Mania decompilation](https://github.com/RSDKModding/Sonic-Ma
 
 ## Features
 
-* **The GamePad screen.** While you play on the TV, the GamePad shows its own screen ([see below](#the-gamepad-screen)). You can also mirror the game to the GamePad for off-TV play.
+* **The GamePad screen.** While you play on the TV, the GamePad shows its own screen ([see below](#the-gamepad-screen)). It can also mirror the game, sharp at the GamePad's own resolution, or turn its display off.
 * **Current game and engine code.** Includes the decompilation's fixes since the first Wii U port, among them faster saving and loading.
 * **Screen filters.** Sharp, Smooth and two CRT styles with scanlines, in Options > Video.
 * **Reworked audio driver.** Fixes broken loops, pops and a possible hang.
@@ -30,12 +30,16 @@ Touch the tabs at the top to switch between them.
 |---|---|
 | **Game** | Zone, mode, characters and save slot. Time, score, rings and lives in the game's own HUD art (your team in Encore). The save's Chaos Emeralds and the item boxes you just opened. |
 | **Achievements** | All 18 achievements with their unlock dates. You get a notice and a sound on the GamePad when you unlock one. |
-| **Options** | GamePad mode, TV HUD (shown, auto or hidden), seven themes, camera (classic or ahead) and extras. Tap the **i** on an option to see what it does. |
+| **Options** | GamePad mode (this screen, mirror or off), TV HUD (shown, auto or hidden), seven themes, camera (classic or ahead) and extras. Tap the **i** on an option to see what it does. |
 | **Extras** | Immortal, air jump and a stage select that covers every stage, bonus stage and video. Turn on Extras in Options to show this tab. |
 
 The text follows the game's language: English, French, Italian, German, Spanish or Japanese.
 
-**Off-TV play:** set **Options > GamePad** to **Mirror** and the GamePad shows the game, as on the TV. To get the GamePad screen back, hold a finger still on the touch screen for one second.
+**GamePad modes:** press the **right stick** to switch between the GamePad screen, **Mirror** and **Off**, or pick one in **Options > GamePad**.
+
+* **Mirror** shows the game on the GamePad for off-TV play, drawn at the GamePad's own 854x480 (the game's pixels twice over) rather than shrunk from the TV.
+* **Off** turns the GamePad's display off. It comes back on for the HOME menu and when you quit.
+* From Mirror or Off, holding a finger still on the touch screen for one second also brings the GamePad screen back.
 
 | Achievements | Options (Sonic theme) |
 |---|---|
