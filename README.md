@@ -15,8 +15,9 @@ Built on the [Sonic Mania decompilation](https://github.com/RSDKModding/Sonic-Ma
 ## Features
 
 * **The GamePad screen.** While you play on the TV, the GamePad shows its own screen ([see below](#the-gamepad-screen)). It can also mirror the game, sharp at the GamePad's own resolution, or turn its display off.
+* **A pause menu on the TV.** Press **−** for a widescreen menu over the game, worked with the buttons ([see below](#the-tv-menu)).
 * **Current game and engine code.** Includes the decompilation's fixes since the first Wii U port, among them faster saving and loading.
-* **Screen filters.** Sharp, Smooth and two CRT styles with scanlines, in Options > Video.
+* **Screen filters.** None, Clean, CRT-Sharp and CRT-Soft in Options > Video, tuned against the game's own filters on Switch. The GamePad can have its own filter when it mirrors.
 * **Reworked audio driver.** Fixes broken loops, pops and a possible hang.
 * **Your Mii's name** in the main menu, accented characters included.
 * **Sonic Mania Plus**, if you own it: Encore Mode, Mighty and Ray.
@@ -53,6 +54,33 @@ The text follows the game's language: English, French, Italian, German, Spanish 
 |---|---|
 | ![Main menu with a CRT filter and the Mii's name](docs/screenshots/tv-main-menu.jpg) | ![Act clear in Encore Mode](docs/screenshots/tv-encore.jpg) |
 
+## The TV menu
+
+Press **−** (SELECT) during the game for a widescreen menu on the TV, worked with the buttons: **L / R** change the tab, the **d-pad** chooses, **A** changes, **B** or **−** go back to the game. The game stands still while it is open. It is a port of the pause menu of tinaut1986's Sonic Mania Vita port.
+
+* **Tabs:** Game, Achievements, Options and Extras, as on the GamePad screen.
+* **Three looks:** Classic (the GamePad screen's panels), Mania (the game's Options menu) and Pause (the game's pause menu, the game dimmed behind).
+* **Options:** the look, the font (the game's own letters or the console's, on the GamePad screen too), GamePad mode, **GamePad filter** (the mirror's own filter, for example a CRT filter on the TV and clean pixels on the GamePad), camera, extras, an FPS counter in a corner of the TV, and the intro video.
+* The menu's text is in English for now.
+
+| Pause look: Options | Mania look: Options |
+|---|---|
+| ![The TV menu's Options tab in the Pause look](docs/screenshots/tv-menu-pause-options.jpg) | ![The TV menu's Options tab in the Mania look](docs/screenshots/tv-menu-mania-options.jpg) |
+| **Pause look: Game** | **Classic look: Game** |
+| ![The TV menu's Game tab in the Pause look, the game dimmed behind](docs/screenshots/tv-menu-pause-game.jpg) | ![The TV menu's Game tab in the Classic look](docs/screenshots/tv-menu-classic-game.jpg) |
+| **Achievements** | **The game's letters on the GamePad screen** |
+| ![The TV menu's Achievements tab](docs/screenshots/tv-menu-achievements.jpg) | ![The GamePad screen with the game's own font](docs/screenshots/gamepad-game-font.png) |
+
+<sub>The FPS counter in the corner is the menu's Show FPS option.</sub>
+
+### Screen filters
+
+| Clean | CRT-Sharp |
+|---|---|
+| ![Options > Video with the Clean filter](docs/screenshots/tv-filter-clean.jpg) | ![Options > Video with the CRT-Sharp filter](docs/screenshots/tv-filter-crt-sharp.jpg) |
+
+![Green Hill Zone with the CRT-Sharp filter](docs/screenshots/tv-crt-sharp.jpg)
+
 ## Installing
 
 You need a Wii U with the [Aroma](https://aroma.foryour.cafe/) homebrew environment.
@@ -73,7 +101,7 @@ The game keeps its saves and settings in `sd:/RSDK/v5/`. Updating to a new versi
 
 ## Known limitations
 
-* The screen filters approximate the PC shaders: no screen curvature, phosphor mask or bloom.
+* The screen filters are drawn without shaders, matched by eye and by measurement to the game's filters on Switch: no screen curvature or phosphor mask.
 * Code mods (mods with a `LogicFile`) do not load on the Wii U. Data-only mods do.
 
 ## Building
@@ -111,7 +139,7 @@ The decompilation and the original code are not ours. This port stands on the wo
 
 * **[Rubberduckycooly](https://github.com/Rubberduckycooly), chuliRMG and the RSDKModding team**, for the Sonic Mania and RSDKv5 decompilations.
 * **[Clownacy](https://github.com/Clownacy)**, for the first Wii U port.
-* **[tinaut1986](https://github.com/tinaut1986)**, for the [Sonic Mania 3DS port](https://github.com/tinaut1986/RSDKv5-Decompilation), whose bottom screen became the GamePad screen.
+* **[tinaut1986](https://github.com/tinaut1986)**, for the [Sonic Mania 3DS and Vita ports](https://github.com/tinaut1986/RSDKv5-Decompilation): the 3DS bottom screen became the GamePad screen, the Vita pause menu became the TV menu.
 * **[GaryOderNichts](https://github.com/GaryOderNichts) and [devkitPro](https://github.com/devkitPro)**, for SDL2 on the Wii U and the toolchain.
 * **SEGA, Headcannon and Evening Star**, for Sonic Mania.
 
