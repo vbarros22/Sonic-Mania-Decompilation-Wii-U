@@ -36,7 +36,7 @@ Touch the tabs at the top to switch between them.
 
 The text follows the game's language: English, French, Italian, German, Spanish or Japanese.
 
-**GamePad modes:** press the **right stick** to switch between the GamePad screen and **Mirror**. **Off** is picked in **Options > GamePad** (on the GamePad screen or in the TV menu).
+**GamePad modes:** the GamePad plays the sound only in Mirror; on the GamePad screen and in Off it stays on the TV. Press the **right stick** to switch between the GamePad screen and **Mirror**. **Off** is picked in **Options > GamePad** (on the GamePad screen or in the TV menu).
 
 * **Mirror** shows the game on the GamePad for off-TV play, drawn at the GamePad's own 854x480 (the game's pixels twice over) rather than shrunk from the TV.
 * **Off** turns the GamePad's display and speaker off. They come back on for the HOME menu and when you quit.
