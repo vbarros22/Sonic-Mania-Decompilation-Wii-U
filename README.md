@@ -16,6 +16,7 @@ Built on the [Sonic Mania decompilation](https://github.com/RSDKModding/Sonic-Ma
 
 * **The GamePad screen.** While you play on the TV, the GamePad shows its own screen ([see below](#the-gamepad-screen)). It can also mirror the game, sharp at the GamePad's own resolution, or turn its display off.
 * **A pause menu on the TV.** Press **−** for a widescreen menu over the game, worked with the buttons ([see below](#the-tv-menu)).
+* **Controllers:** the GamePad, the Wii U Pro Controller, and the Wii Remote, held sideways or with a Nunchuk. Tested on a real Wii U.
 * **Current game and engine code.** Includes the decompilation's fixes since the first Wii U port, among them faster saving and loading.
 * **Screen filters.** None, Clean, CRT-Sharp and CRT-Soft in Options > Video, tuned against the game's own filters on Switch. The GamePad can have its own filter when it mirrors.
 * **Reworked audio driver.** Fixes broken loops, pops and a possible hang.
